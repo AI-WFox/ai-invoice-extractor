@@ -1,8 +1,17 @@
-# AI Invoice Extractor
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
+    <img alt="ai-invoice-extractor: invoices and phone scans to structured data, with rule checks, a review queue and a silent-error eval" src="docs/banner-light.png" width="100%">
+  </picture>
+</p>
 
-[![tests](https://github.com/AI-WFox/ai-invoice-extractor/actions/workflows/tests.yml/badge.svg)](https://github.com/AI-WFox/ai-invoice-extractor/actions/workflows/tests.yml)
-![python](https://img.shields.io/badge/python-3.10%2B-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+<p align="center">
+  <a href="https://github.com/AI-WFox/ai-invoice-extractor/actions/workflows/tests.yml"><img alt="tests" src="https://github.com/AI-WFox/ai-invoice-extractor/actions/workflows/tests.yml/badge.svg"></a>
+  <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-blue">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-green">
+</p>
+
+# AI Invoice Extractor
 
 Turn invoices (PDFs and phone scans) into clean, structured data, with
 arithmetic checks, a human review queue for anything doubtful, and an
