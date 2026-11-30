@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="https://github.com/AI-WFox/ai-invoice-extractor/actions/workflows/tests.yml"><img alt="tests" src="https://github.com/AI-WFox/ai-invoice-extractor/actions/workflows/tests.yml/badge.svg"></a>
-  <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-blue">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-green">
+  <a href="https://www.python.org/"><img alt="python" src="https://img.shields.io/badge/python-3.10%2B-blue"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
 # AI Invoice Extractor
